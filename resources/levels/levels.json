@@ -1,0 +1,23 @@
+[
+  {
+    "level_name": "森林边缘",
+    "target_score": 300,
+    "max_plays": 4,
+    "max_discards": 3,
+    "gold_award": 4
+  },
+  {
+    "level_name": "黑暗洞穴",
+    "target_score": 500,
+    "max_plays": 3,
+    "max_discards": 2,
+    "gold_award": 6
+  },
+  {
+    "level_name": "巨龙之巅",
+    "target_score": 800,
+    "max_plays": 3,
+    "max_discards": 2,
+    "gold_award": 8
+  }
+]

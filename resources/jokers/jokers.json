@@ -1,0 +1,72 @@
+[
+  {
+    "id": "joker_001",
+    "name": "幸运对子",
+    "description": "打出[对子]时，倍率+10",
+    "trigger": 0,
+    "effect": 1,
+    "value": 10,
+    "hand_type": 1,
+    "price": 4
+  },
+  {
+    "id": "joker_002",
+    "name": "同花恋人",
+    "description": "打出[同花]时，筹码+35",
+    "trigger": 0,
+    "effect": 0,
+    "value": 35,
+    "hand_type": 5,
+    "price": 5
+  },
+  {
+    "id": "joker_003",
+    "name": "慷慨筹码",
+    "description": "所有出牌筹码+15",
+    "trigger": 0,
+    "effect": 0,
+    "value": 15,
+    "hand_type": -1,
+    "price": 3
+  },
+  {
+    "id": "joker_004",
+    "name": "贪婪倍率",
+    "description": "所有出牌倍率+6",
+    "trigger": 0,
+    "effect": 1,
+    "value": 6,
+    "hand_type": -1,
+    "price": 4
+  },
+  {
+    "id": "joker_005",
+    "name": "顺子大师",
+    "description": "打出[顺子]时，倍率×3",
+    "trigger": 0,
+    "effect": 2,
+    "value": 3,
+    "hand_type": 4,
+    "price": 7
+  },
+  {
+    "id": "joker_006",
+    "name": "葫芦之力",
+    "description": "打出[葫芦]时，倍率+20",
+    "trigger": 0,
+    "effect": 1,
+    "value": 20,
+    "hand_type": 6,
+    "price": 6
+  },
+  {
+    "id": "joker_007",
+    "name": "同花顺狂热",
+    "description": "打出[同花顺]时，倍率×5",
+    "trigger": 0,
+    "effect": 2,
+    "value": 5,
+    "hand_type": 8,
+    "price": 9
+  }
+]

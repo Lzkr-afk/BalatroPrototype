@@ -1,0 +1,15 @@
+# Godot 编辑器生成
+.godot/
+*.import
+*.translation
+
+# 可执行文件
+*.exe
+*.dll
+*.pck
+*.zip
+
+# 系统文件
+*.log
+Thumbs.db
+.DS_Store

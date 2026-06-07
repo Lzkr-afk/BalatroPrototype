@@ -1,0 +1,37 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Balatro简易原型"
+config/description="简化版《小丑牌》核心玩法原型"
+config/version="0.1"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.6")
+
+[autoload]
+
+Globals="*res://autoload/Globals.gd"
+EventBus="*res://autoload/EventBus.gd"
+AudioManager="*res://autoload/AudioManager.gd"
+
+[input]
+
+ui_accept={
+"deadzone": 0.5,
+"events": [{
+"input_type": "key",
+"keycode": 4194309
+}]
+}
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
